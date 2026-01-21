@@ -48,6 +48,6 @@
 
 <p><strong>Contact Us</strong></p>
 <p>If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at the following email address: </p>
-<p><a href="mailto:mauriciofelippe@gmail.com">mauriciofelippe@gmail.com</a></p>
+<p><a href="mailto:game@mauriciofelippe.com">game@mauriciofelippe.com</a></p>
 </body>
 </html>
